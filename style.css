@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body {
+  background-color: #000000; 
+  color: #ffffff;            
+}
+
+.navbar {
+    background-color: #000000 ;
+    min-height: 85px;
+    padding: 5px 30px;
+}
+
+
+.navbar-brand img {
+    width: 85px;
+    height: 70px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+.navbar-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #27b9e8 ;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* PESQUISA */
+.pesquisa {
+    display: flex;
+    align-items: center;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 10px 20px;
+    margin-left: 10px;
+    flex-grow: 1;
+}
+
+.pesquisa i {
+    color: #888;
+    font-size: 20px;
+}
+
+.pesquisa input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    padding-left: 12px;
+    font-size: 17px;
+}
+
+/* SACOLA */
+.sacola {
+    color: white;
+    background: #000000;
+    padding: 17px;
+    margin-left: 25px;
+    font-size: 22px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    background: #27b9e8;
+    color: #07131a;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 17px 25px;
+    border-radius: 12px;
+    margin-left: 30px;
+}
+
+
+
+.banner img {
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;  
+    margin-top: 12px;
+    
+    
+}
+
+
+
+    
+@media (max-width: 991px) {
+  
+  .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0 !important;
+  }
+
+ 
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    padding: 15px 20px;
+    z-index: 1000;
+  }
+
+  
+  .pesquisa {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
